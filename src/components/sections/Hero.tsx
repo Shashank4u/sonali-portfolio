@@ -204,7 +204,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#050508]">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#050508] pt-28 pb-16 lg:py-0">
       {/* Background layers */}
       <ParticleCanvas />
       <MouseGradient />
@@ -234,7 +234,7 @@ export default function Hero() {
             variants={containerVariants}
             initial="hidden"
             animate="show"
-            className="flex flex-col items-center lg:items-start gap-6 text-center lg:text-left order-2 lg:order-1"
+            className="flex flex-col items-center lg:items-start gap-5 sm:gap-6 text-center lg:text-left"
           >
             {/* Badge */}
             <motion.div variants={itemVariants}>
@@ -317,7 +317,7 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.92, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 1, ease: [0.23, 1, 0.32, 1], delay: 0.25 }}
-            className="order-1 lg:order-2 flex justify-center lg:justify-end"
+            className="flex justify-center lg:justify-end"
           >
             <div className="relative">
               {/* Glow */}
@@ -336,7 +336,7 @@ export default function Hero() {
               />
 
               {/* Frame */}
-              <div className="relative w-[280px] sm:w-[320px] lg:w-[360px] aspect-[3/4] rounded-[2rem] overflow-hidden gradient-border bg-[var(--card-bg)] shadow-2xl shadow-purple-900/30">
+              <div className="relative w-[230px] sm:w-[300px] lg:w-[360px] aspect-[3/4] rounded-[2rem] overflow-hidden gradient-border bg-[var(--card-bg)] shadow-2xl shadow-purple-900/30">
                 <Image
                   src="/sonali-portrait.png"
                   alt="Sonali Mandloi — Digital Marketing Strategist"
@@ -363,7 +363,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 1.6, duration: 0.6 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/30 hover:text-white/60 transition-colors group"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 hidden lg:flex flex-col items-center gap-2 text-white/30 hover:text-white/60 transition-colors group"
       >
         <span className="text-xs tracking-widest uppercase font-medium">Scroll</span>
         <motion.div
